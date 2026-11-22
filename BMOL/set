@@ -1720,8 +1720,6 @@ card:
 	notes:
 		{{Special Summon this card}}
 		{{Reduce Level}}
-		{{Excavate cards from the top of your Deck}}
-		{{Set 1 excavated Spell/Trap?}}
 		
 		Prospector: finds and identifies ore
 		=> first two effects are purely utility (gets on the field from Whenua search or Onu-Koro draw + adjusts Levels for Ussalry with topical LP gain bonus)
@@ -1730,8 +1728,15 @@ card:
 		==> generically useful effect, so limited by scaling with number of Matoran et al you control ... not sure how that impacts usability though
 		===> maybe better as a fixed 3 if you control at least 1 relevant monster
 		===> could also scale with EARTH, but all Onu-Matoran so far at least mention the archetype in some capacity
+		=> 5.3.1, first adjustments
+		==> Special Summon from hand doesn't require adding, also lets you get out other EARTH Warriors (to replace Ahkmou), and applies an EARTH lock (to discourage use in Po-Koro)
+		===> potentially annoying: EARTH lock means you can't get Champions material with this
+		===> meanwhile an EARTH effect lock would prevent using Hahli that turn, which is an odd thing to do as a MNOG2 character (also it's less inconvenient for Po-Koro)
+		==> effects 2 and 3 rolled into one, setting a Spell/Trap removed for simplicity (Prosperity synergy is still present because that has a GY effect)
+		===> the "prospecting" is now the LP gain from dumping EARTH monsters
+		===> sending deliberately not as cost, if someone Ashes this that's probably actively good for Onu-Koro with all its other draw and search effects
 	time created: 2025-08-17 17:54:20
-	time modified: 2026-11-17 00:07:54
+	time modified: 2026-11-22 12:37:20
 	card type: effect monster
 	name: Matoran Prospector Azibo
 	attribute: earth
@@ -1743,7 +1748,7 @@ card:
 	type 4: <word-list-ENeffect></word-list-ENeffect>
 	type 5: <word-list-ENeffect></word-list-ENeffect>
 	monster type: <prefix>[</prefix><word-list-ENrace>Warrior</word-list-ENrace><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
-	rule text: If this card is added from the Deck to your hand: You can reveal it; Special Summon it. You can target 1 Level 3 or higher monster you control; reduce its Level by 1 or 2, and if you do, gain 600 LP. If this card is sent to the GY: You can excavate cards from the top of your Deck, equal to the number of "Toa", "Matoran", and "Turaga" monsters you control, and if you do, you can Set 1 excavated Spell/Trap, also send the rest to the GY. You can only use each effect of "Matoran Prospector Azibo" once per turn.
+	rule text: You can reveal this card in your hand; Special Summon 1 Level 4 or lower EARTH Warrior monster from your hand, also you cannot Special Summon from the Extra Deck for the rest of this turn, except EARTH monsters. You can target 1 Level 3 or higher monster you control; send the top 1 or 2 cards of your Deck to the GY, and if you do, reduce that monster's Level by the number sent, also gain 400 LP for each EARTH monster sent. You can only use each effect of "Matoran Prospector Azibo" once per turn.
 	attack: 1600
 	defense: 1400
 	gamecode: 10100417
