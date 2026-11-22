@@ -1548,14 +1548,15 @@ card:
 	has styling: false
 	notes:
 		{{Send 1 "Matoran" card from your Deck to the GY}}
-		{{Set either this card or a Trap from your GY}}
-		{{Set 1 Trap from your GY?}}
+		{{Normal Summon 1 WATER Warrior monster}}
 		
 		The Normal Summon that gets us to Kantai
 		=> specifically, dumps a Matoran *card* into the GY, then sets a Trap from there, which just so happens to be a way to get Kantai straight from Deck to field
 		=> when you make Nuju from that setup, you can immediately get either Toudou or Kantai back
+		==> scratch that, an extra Normal Summon gets us much more
+		==> keep it simple - just banish self and trap as cost to make it Ko-coded (maybe Jaa can then get the Trap back?)
 	time created: 2025-08-17 18:39:54
-	time modified: 2026-11-07 22:39:43
+	time modified: 2026-11-22 15:56:45
 	card type: effect monster
 	name: Matoran Trapper Toudo
 	attribute: water
@@ -1567,7 +1568,7 @@ card:
 	type 4: <word-list-ENeffect></word-list-ENeffect>
 	type 5: <word-list-ENeffect></word-list-ENeffect>
 	monster type: <prefix>[</prefix><word-list-ENrace>Warrior</word-list-ENrace><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
-	rule text: If this card is Normal Summoned or flipped face-up: You can send 1 "Matoran" card from your Deck to the GY, then you can Set 1 Trap from your GY. If this card is sent from the field to the GY: You can target 1 Trap in your GY; Set either it or this card, and shuffle the other into your Deck. You can only use each effect of "Matoran Trapper Toudo" once per turn.
+	rule text: If this card is Normal Summoned or flipped face-up: You can send 1 "Matoran" card from your Deck to the GY, except "Matoran Trapper Toudo", then you can Set 1 Trap from your GY. You can banish this card and 1 Trap from your GY; immediately after this effect resolves, Normal Summon 1 WATER Warrior monster. You can only use each effect of "Matoran Trapper Toudo" once per turn.
 	attack: 1200
 	defense: 1800
 	gamecode: 10100423
