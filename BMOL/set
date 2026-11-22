@@ -699,17 +699,18 @@ card:
 		Principle of Peace: Can't hurt me under the non-aggression pact
 		=> le omni-negate Counter Trap with the same condition as Ko-Koro's main floodgate
 		==> actually already the experimental new condition, "resolved" instead of "activated", so you can in theory negate your own accidental activation with this
+		===> 5.3.1 - actually it might be better to make this a monster effect lock after you negate, then activated/resolved is a moot distinction and you can still reasonably use e.g. Emergence + Chamber in Ko-Koro (plus it seem the resolution detection isn't quite working perfectly?)
 		==> Spell/Trap negate isn't quite in line with the principle, but technically should be what we need more with the floodgate on?
 		===> then again, Kantai does cover S/T activations, so maybe this would be good against monster effects off the field...
 		=> Willpower as simple global destruction replacement from GY
 	time created: 2017-01-31 20:07:12
-	time modified: 2026-11-08 01:26:02
+	time modified: 2026-11-22 17:31:41
 	card type: trap card
 	name: The Principle Of Peace
 	attribute: trap
 	level: <sym-auto>!</sym-auto>
 	image: image66
-	rule text: When a Spell/Trap Card, or monster effect, is activated while you control a "Toa", "Matoran", or "Turaga" monster and have not resolved any monster effects this turn: Negate the activation, and if you do, place that card on the bottom of the Deck. If a card(s) you control would be destroyed by battle or card effect, while you control a Warrior monster, you can banish this card from your GY instead. You can only use each effect of "The Principle of Peace" once per turn.
+	rule text: When a Spell/Trap Card, or monster effect, is activated while you control a "Toa", "Matoran", or "Turaga" monster: Negate the activation, and if you do, place that card on the bottom of the Deck, also you cannot activate monster effects for the rest of this turn. If a card(s) you control would be destroyed by battle or card effect, while you control a Warrior monster, you can banish this card from your GY instead. You can only use each effect of "The Principle of Peace" once per turn.
 	gamecode: 10100422
 card:
 	has styling: false
