@@ -5,7 +5,7 @@ set info:
 	title: Bionicle - Mask of Light
 	code: BMOL
 	language: EN
-	edition: Version 5.3.1
+	edition: Version 5.3.2
 	copyright: © 2014 THE LEGO GROUP
 card:
 	has styling: false
@@ -685,13 +685,13 @@ card:
 		=> Stamina GY effect helps your Warriors dodge while recycling even more and giving you LP in return - ensures you can keep fighting next turn too
 		=> both are also a way to put any non-EARTH monsters you may run back into rotation, activation effect even does S/T
 	time created: 2017-01-31 20:07:12
-	time modified: 2026-11-22 13:06:43
+	time modified: 2026-12-02 18:47:26
 	card type: trap card
 	name: The Principle Of Prosperity
 	attribute: trap
 	level: <sym-auto>^</sym-auto>
 	image: image11
-	rule text: You can target up to 3 cards in any GY(s), including a "Toa", "Matoran", or "Turaga" monster in your GY; shuffle them into the Deck, then draw 1 card. You can banish this card from your GY, then target 1 Warrior monster you control; banish it until the End Phase, then you can shuffle up to 3 monsters from your GY and/or banishment into the Deck, and if you do, gain 600 LP for each card shuffled. You can only use each effect of "The Principle of Prosperity" once per turn.
+	rule text: You can target up to 3 cards in any GY(s), including a "Matoran", "Toa", or "Turaga" monster in your GY; shuffle them into the Deck, then draw 1 card. You can banish this card from your GY, then target 1 Warrior monster you control; banish it until the End Phase, then you can shuffle up to 3 monsters from your GY and/or banishment into the Deck, and if you do, gain 600 LP for each card shuffled. You can only use each effect of "The Principle of Prosperity" once per turn.
 	gamecode: 10100416
 card:
 	has styling: false
@@ -706,13 +706,13 @@ card:
 		===> then again, Kantai does cover S/T activations, so maybe this would be good against monster effects off the field...
 		=> Willpower as simple global destruction replacement from GY
 	time created: 2017-01-31 20:07:12
-	time modified: 2026-11-22 17:31:41
+	time modified: 2026-12-02 18:47:43
 	card type: trap card
 	name: The Principle Of Peace
 	attribute: trap
 	level: <sym-auto>!</sym-auto>
 	image: image66
-	rule text: When a Spell/Trap Card, or monster effect, is activated while you control a "Toa", "Matoran", or "Turaga" monster: Negate the activation, and if you do, place that card on the bottom of the Deck, also you cannot activate monster effects for the rest of this turn. If a card(s) you control would be destroyed by battle or card effect, while you control a Warrior monster, you can banish this card from your GY instead. You can only use each effect of "The Principle of Peace" once per turn.
+	rule text: When a Spell/Trap Card, or monster effect, is activated while you control a "Matoran", "Toa", or "Turaga" monster: Negate the activation, and if you do, place that card on the bottom of the Deck, also you cannot activate monster effects for the rest of this turn. If a card(s) you control would be destroyed by battle or card effect, while you control a Warrior monster, you can banish this card from your GY instead. You can only use each effect of "The Principle of Peace" once per turn.
 	gamecode: 10100422
 card:
 	has styling: false

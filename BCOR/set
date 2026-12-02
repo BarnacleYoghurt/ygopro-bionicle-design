@@ -1988,7 +1988,7 @@ card:
 		{{Add to hand}}
 		{{Add another card?}}
 	time created: 2015-02-01 11:32:26
-	time modified: 2025-03-16 09:23:33
+	time modified: 2026-12-02 18:51:21
 	extra data:
 		yugioh-standard-extra:
 			card frame: effect monster
@@ -2005,7 +2005,7 @@ card:
 	number: BCOR-EN059
 	rule text:
 		During your End Phase, if you do not control a face-up Field Spell Card: Destroy this card. During your Main Phase: You can excavate cards from the top of your Deck until you excavate a monster, then apply 1 of these effects. You can only use this effect of "Vuata Maca Tree" once per turn.
-		<sym-auto>*</sym-auto>Special Summon "Matoran", "Turaga", and/or "Toa" monsters from your hand and/or GY whose total Levels are less than or equal to that monster's Level and shuffle all excavated cards into the Deck.
+		<sym-auto>*</sym-auto>Special Summon "Matoran", "Toa", and/or "Turaga" monsters from your hand and/or GY whose total Levels are less than or equal to that monster's Level and shuffle all excavated cards into the Deck.
 		<sym-auto>*</sym-auto>Add that monster to your hand if it is a "Matoran", "Toa", or "Turaga" monster and shuffle the remaining cards into the Deck.
 	pendulum text: When you Special Summon a "Rahi" monster(s): You can select 1 of those monster(s); Special Summon 1 "Rahi" monster with the same Type and Level from your hand or Graveyard. You can only use this effect of "Nui-Rama, Fly Rahi" once per turn.
 	attack: 

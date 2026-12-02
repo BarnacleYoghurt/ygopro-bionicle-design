@@ -5,7 +5,7 @@ set info:
 	title: Bionicle - Coming of the Toa
 	code: BCOT
 	language: EN
-	edition: Version 5.2.2
+	edition: Version 5.3.2
 	copyright: © 2014 THE LEGO GROUP
 styling:
 	yugioh-series10:
@@ -2748,13 +2748,13 @@ card:
 		Updated to do the same thing in a way that represents the idea of sealing away and then unsealing better
 		=> considering the inherent slowness of being a trap and the archetype lock on how you gain counters, this would probably be ok even without the 1-turn delay for the added card
 	time created: 2014-12-13 23:24:36
-	time modified: 2022-06-13 09:59:52
+	time modified: 2026-12-02 18:49:17
 	card type: trap card
 	name: Makoki Stone
 	attribute: trap
 	level: <sym-auto>%</sym-auto>
 	image: image66
-	rule text: When this card is activated: Banish 1 card from your Deck, face-down. Each time a "Matoran", "Turaga", or "Toa" monster effect is activated, place 1 Key Counter on this card when that effect resolves (max. 6). You can send this card with 6 Key Counters to the GY; add the card banished by this card's effect to your hand. You can only control 1 "Makoki Stone".
+	rule text: When this card is activated: Banish 1 card from your Deck, face-down. Each time a "Matoran", "Toa", or "Turaga" monster effect is activated, place 1 Key Counter on this card when that effect resolves (max. 6). You can send this card with 6 Key Counters to the GY; add the card banished by this card's effect to your hand. You can only control 1 "Makoki Stone".
 	rarity: common
 	gamecode: 10100054
 card:
@@ -2779,7 +2779,7 @@ card:
 		===> Banish afterwards so it only needs to be dealt with twice at most
 		===> HOPT just to ensure no other cards that trigger when something is equipped (e.g. Charles) can get too easy plusses off it 
 	time created: 2014-12-04 22:54:03
-	time modified: 2022-06-11 16:34:33
+	time modified: 2026-12-02 18:50:02
 	extra data:
 		yugioh-standard-extra:
 			card frame: spell card
@@ -2793,7 +2793,7 @@ card:
 	type 2: <word-list-ENeffect></word-list-ENeffect>
 	type 3: <word-list-ENeffect></word-list-ENeffect>
 	monster type: <word-list-ENrace></word-list-ENrace><word-list-ENeffect></word-list-ENeffect><word-list-ENeffect></word-list-ENeffect>
-	rule text: If another "Kanohi" card becomes equipped to the equipped monster, destroy this card. At the start of the Damage Step, if a "Matoran", "Turaga", or "Toa" monster equipped with this card battles an opponent's monster: You can destroy both this card and that opponent's monster. When a monster declares an attack, while this card is in your GY: You can equip this card to 1 monster you control with the highest ATK (your choice, if tied), but banish this card when it leaves the field. You can only use this effect of "Copper Kanohi of Victory" once per turn.
+	rule text: If another "Kanohi" card becomes equipped to the equipped monster, destroy this card. At the start of the Damage Step, if a "Matoran", "Toa", or "Turaga" monster equipped with this card battles an opponent's monster: You can destroy both this card and that opponent's monster. When a monster declares an attack, while this card is in your GY: You can equip this card to 1 monster you control with the highest ATK (your choice, if tied), but banish this card when it leaves the field. You can only use this effect of "Copper Kanohi of Victory" once per turn.
 	rarity: common
 	gamecode: 10100056
 version control:
