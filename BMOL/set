@@ -1414,12 +1414,13 @@ card:
 		=> WATER monster discard has generic synergy, but also can trigger our own Nixie or Kotu, and reduces unwanted compatibility with Ko-Koro
 		==> limited to the turn she was summoned, so you can't get two monsters from deck by turn 1 if you do the turn 0 SS
 		=> might be kind of a big turn 0 enabler in Mermail or whatever too, so add a Purity condition on the self-SS to have some kind of tradeoff
+		==> upon further consideration, this is a huge pain in the ass to deckbuild around; the fact that it comes with engine requirements probably makes it non-splashable enough anyway, so drop that restriction again
 		
 		Initially considered version (no turn 0 play but disruption, kind of):
 		"You can discard 1 WATER monster; Special Summon 1 WATER "Matoran" monster from your Deck, except "Matoran Shipwright Marka". If this card is in your hand or GY (Quick Effect): You can choose 1 Main Monster Zone your WATER Link Monster points to; if there is a monster in that Zone, banish it (until the End Phase), also, after that, Special Summon this card to that Zone, but banish it when it leaves the field. You can only use each effect of "Matoran Shipwright Marka" once per turn."
 		=> that second effect might still resurface (hah) on that Boat Xyz or whatever
 	time created: 2025-07-19 19:55:02
-	time modified: 2026-11-22 18:19:58
+	time modified: 2026-12-02 15:37:00
 	card type: effect monster
 	name: Matoran Shipwright Marka
 	attribute: water
@@ -1431,7 +1432,7 @@ card:
 	type 4: <word-list-ENeffect></word-list-ENeffect>
 	type 5: <word-list-ENeffect></word-list-ENeffect>
 	monster type: <prefix>[</prefix><word-list-ENrace>Warrior</word-list-ENrace><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
-	rule text: If a monster(s) is Special Summoned to your opponent's field while you have no non-WATER monsters in your GY (except during the Damage Step): You can Special Summon this card from your hand. If this card was Normal or Special Summoned this turn (Quick Effect): You can discard 1 WATER monster; Special Summon 1 WATER "Matoran" monster from your Deck in Defense Position, except "Matoran Shipwright Marka", but return it to the hand during the End Phase. You can only use each effect of "Matoran Shipwright Marka" once per turn.
+	rule text: If a monster(s) is Special Summoned to your opponent's field (except during the Damage Step): You can Special Summon this card from your hand. If this card was Normal or Special Summoned this turn (Quick Effect): You can discard 1 WATER monster; Special Summon 1 WATER "Matoran" monster from your Deck in Defense Position, except "Matoran Shipwright Marka", but return it to the hand during the End Phase. You can only use each effect of "Matoran Shipwright Marka" once per turn.
 	attack: 1700
 	defense: 1500
 	gamecode: 10100414
