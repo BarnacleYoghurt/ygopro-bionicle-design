@@ -2025,15 +2025,17 @@ card:
 card:
 	has styling: false
 	notes:
+		You can Special Summon this card (from your hand) by banishing 1 Spell/Trap from your hand or field. If this card is sent to the GY: You can target 1 of your banished Spells/Traps; shuffle it into the Deck, and if you do, Special Summon 1 WATER "Matoran" monster from your GY, except "Matoran Scribe Jaa", but negate its effects, also you cannot Special Summon while you control that face-up monster, except with Spell/Trap effects. You can only use each effect of "Matoran Scribe Jaa" once per turn.
+		
 		{{Special Summon this card from your hand}}
-		{{Place Spell/Trap on top of your Deck and Special Summon 1 WATER "Matoran"}}
+		{{Shuffle Spell/Trap into your Deck and Special Summon 1 WATER "Matoran"}}
 		
 		Could also give one of the Sanctum Guards the slot, but that conceptually overlaps with Nuju's own effect a bit (also would be weird to leave the other one out, they're equally irrelevant)
 		
 		Scribe = copies Nuju's translations of the Wall of Prophecy
 		=> interact with Nuju somehow?
 		==> Special Summon another Matoran from the GY (e.g. Kopeke or Matoro) after being used to make Nuju so he has something to flip for his effect
-		=> negation is reset upon being flipped face-down, so we get a nice fake downside that way<soft-line>
+		=> negation is reset upon being flipped face-down, so we get a nice fake downside that way
 		=> learn something about the future?
 		==> put a card on top of the Deck ("future" symbolism, see Vakama) as condition for GY effect
 		==> recycling any Spell/Trap (assuming you have some way to draw) and summoning a monster in the same effect might be too much, maybe think about that one again
@@ -2044,13 +2046,19 @@ card:
 		=> cost directly sets up GY effect, so you can NS Kopeke, search Jaa, SS Jaa, Kopeke + Jaa -> Nuju, trigger Jaa, put back the card sent to summon Jaa and revive Kopeke, flip Kopeke with Nuju to bounce something
 		
 		v3.20.1: To avoid unintended synergy with Nixie, the S/T is now banished as cost and recycled from banished as well (could be useful with Paleos too)
-		=> summoning another Matoran is now a mandatory part of the second effect, just to ensure it can't be used as a generic recycler of banished S/T</soft-line>
+		=> summoning another Matoran is now a mandatory part of the second effect, just to ensure it can't be used as a generic recycler of banished S/T
 		
 		Sent Takua to the drifts to search for Matoro
 		=> interact with Takua somehow?
 		=> set up Matoro somehow?
+		
+		v5.3.2 revision: Improved synergies especially in pure builds.
+		=> hand effect is now a summoning procedure, so as not to disrupt the Ko-Koro lock
+		=> GY effect shuffles (to save space & not give opponent knowledge) and, more importantly, has an exception in its lock for Spell/Trap effects so we can still use Kantai, Encounter in the Drifts, EP Destiny/Emergence, .... - but not make ED plays
+		==> my cope for not setting up the topdeck after this change: Vakama has visions, so he knows the future exactly; Jaa just knows possibilities from his studies, but not the exact order of the deck
+		==> also the whole process can now be seen as "take a prophecy (S/T), study it, put it back once done, and use the knowledge to guide another Matoran (under cryptic prophecy-related conditions)"
 	time created: 2020-03-02 07:53:28
-	time modified: 2022-06-12 19:05:08
+	time modified: 2026-12-02 18:27:51
 	card type: effect monster
 	name: Matoran Scribe Jaa
 	attribute: water
@@ -2062,7 +2070,7 @@ card:
 	type 4: <word-list-ENeffect></word-list-ENeffect>
 	type 5: <word-list-ENeffect></word-list-ENeffect>
 	monster type: <prefix>[</prefix><word-list-ENrace>Warrior</word-list-ENrace><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
-	rule text: You can banish 1 Spell/Trap from your hand or field; Special Summon this card from your hand. If this card is sent to the GY: You can target 1 of your banished Spells/Traps; place it on top of your Deck, and if you do, Special Summon 1 WATER "Matoran" monster from your GY, except "Matoran Scribe Jaa", but negate its effects, also you cannot Special Summon while you control that face-up monster. You can only use each effect of "Matoran Scribe Jaa" once per turn.
+	rule text: You can Special Summon this card (from your hand) by banishing 1 Spell/Trap from your hand or field. If this card is sent to the GY: You can target 1 of your banished Spells/Traps; shuffle it into the Deck, and if you do, Special Summon 1 WATER "Matoran" monster from your GY, except "Matoran Scribe Jaa", but negate its effects, also you cannot Special Summon while you control that face-up monster, except with Spell/Trap effects. You can only use each effect of "Matoran Scribe Jaa" once per turn.
 	attack: 300
 	defense: 700
 	gamecode: 10100065
