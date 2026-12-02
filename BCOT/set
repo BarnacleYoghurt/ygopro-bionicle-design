@@ -793,19 +793,20 @@ card:
 		==> or make Nokama untargetable/indestructible by battle while pointing to a monster
 		==> or make Gali suppress battle in addition to effects
 		
-		Potentialy buffs:
+		Potential buffs:
 		=> Give CL2 speed boost during own turn as well - rather not, because right now we have a certain level of focus on the opponent's turn
+		==> 5.3.2 revision: let's do that after all, otherwise it just makes the card worse going second for no real reason
 		
 		Note: ED restriction can be circumvented if you have two - just set one to replace the face-up one
 		=> Maybe make that a lingering effect when activating the summon or the card?
 	time created: 2014-12-09 17:11:13
-	time modified: 2022-06-05 10:10:39
+	time modified: 2026-12-02 15:58:43
 	card type: spell card
 	name: Ga-Koro, Village of Water
 	attribute: spell
 	level: <sym-auto>&</sym-auto>
 	image: image14
-	rule text: During your opponent's turn, if all monsters in your GY are WATER (min. 1), your opponent cannot activate cards or effects in response to the activation of your WATER monster effects as Chain Link 2 or higher. You can banish 1 monster from your GY; Special Summon 1 WATER monster from your hand in Defense Position, but its effects are negated and it becomes the same Type as the banished monster's, also you cannot Special Summon monsters from the Extra Deck for the rest of this turn, except WATER monsters. You can only use this effect of "Ga-Koro, Village of Water" once per turn.
+	rule text: If all monsters in your GY are WATER (min. 1), your opponent cannot activate cards or effects in response to the activation of your WATER monster effects as Chain Link 2 or higher. You can banish 1 monster from your GY; Special Summon 1 WATER monster from your hand in Defense Position, but its effects are negated and it becomes the same Type as the banished monster's, also you cannot Special Summon monsters from the Extra Deck for the rest of this turn, except WATER monsters. You can only use this effect of "Ga-Koro, Village of Water" once per turn.
 	rarity: common
 	gamecode: 10100026
 card:
