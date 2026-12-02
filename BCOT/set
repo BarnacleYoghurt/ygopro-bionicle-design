@@ -1463,6 +1463,7 @@ card:
 		=> Ussal synergy without explicitly mentioning Rahi yet (still in BCOT!): Discard self to mill an EARTH, balanced by the need to control a Matoran (the traveler)
 		==> sending an Ussal can revive Midak himself or another EARTH here, could also have a more balanced Onepu work with this by summoning EARTH Rahi from GY
 		==> also gains 400 LP to set up Onu-Koro (guiding the traveler there)
+		==> v5.3.2 revision: Toa or Turaga work too, so this is a live Whenua search (careful, though - any EARTH Warrior deck can make Whenua!)
 		===> the number 400 is because that's what Whenua would gain if the monster was sent from hand or field, but since Midak does his work away from Onu-Koro he has to take care of his own reward
 		==> working directly from the hand makes Midak + Onu-Koro an easy recursive engine, especially because Onu-Koro can always shuffle back the Ussal as well
 		
@@ -1471,7 +1472,7 @@ card:
 		==> Should even be implementable with EFFECT_SEND_REPLACE
 		==> only from GY so we don't get any weird edge cases when outside the original owner's possession
 	time created: 2020-03-02 07:53:28
-	time modified: 2022-06-12 17:26:42
+	time modified: 2026-12-02 17:49:47
 	card type: effect monster
 	name: Matoran Tender Midak
 	attribute: earth
@@ -1483,7 +1484,7 @@ card:
 	type 4: <word-list-ENeffect></word-list-ENeffect>
 	type 5: <word-list-ENeffect></word-list-ENeffect>
 	monster type: <prefix>[</prefix><word-list-ENrace>Warrior</word-list-ENrace><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
-	rule text: If you control a "Matoran" monster, except "Matoran Tender Midak": You can send this card from your hand to the GY; send 1 EARTH monster from your Deck to the GY, and if you do, gain 400 LP. If this card in your GY would be returned to the Deck by a card effect, you can add it to your hand instead. You can only use each effect of "Matoran Tender Midak" once per turn.
+	rule text: If you control a "Matoran", "Toa", or "Turaga" monster, except "Matoran Tender Midak": You can send this card from your hand to the GY; send 1 EARTH monster from your Deck to the GY, and if you do, gain 400 LP. If this card in your GY would be returned to the Deck by a card effect, you can add it to your hand instead. You can only use each effect of "Matoran Tender Midak" once per turn.
 	attack: 500
 	defense: 500
 	copyright: 2014 THE LEGO GROUP
