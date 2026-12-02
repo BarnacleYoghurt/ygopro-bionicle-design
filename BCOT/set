@@ -1926,8 +1926,12 @@ card:
 		==>  Limiting to face-up S/T solves that nicely, suits the primary use case, and keeps the risk of unwanted generic usefulness fairly low
 		=> v3.16.3: Rather than re-enabling protection every EP, apply it once per Special Summon - we want to discourage long stall situations anyway and activating the effect all the time gets annoying
 		==> As a little buff in exchange, protection condition now just requires any WATER monster, which conveniently also simplifies the text a lot
+		
+		v5.3.2 revision:
+		=> with the final wording, there's really no need to limit the protection to face-up cards - does technically get complicated if face-down cards are rearranged, but there are targeted protection effects for monsters already that don't give a hoot even though Shifting Shadows exists, so...
+		=> finally make the bounce perfectly straightforward via "target an equal number"
 	time created: 2014-12-08 21:30:21
-	time modified: 2022-06-04 18:10:22
+	time modified: 2026-12-02 17:27:06
 	card type: link monster
 	name: Turaga Nuju
 	attribute: water
@@ -1941,7 +1945,7 @@ card:
 	monster type: <prefix>[</prefix><word-list-ENrace>Spellcaster</word-list-ENrace><sep> / </sep><word-list-ENeffect>Link</word-list-ENeffect><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
 	rule text:
 		2 monsters, including a WATER Warrior monster
-		If this card is Special Summoned: You can target 1 face-up Spell/Trap you control; until the end of the next turn, while you control a WATER monster, that target cannot be destroyed by card effects (even if this card leaves the field). Once per turn: You can target any number of cards your opponent controls; change face-up monsters you control to face-down Defense Position, equal to the number of targeted cards, and if you do, return those targeted cards to the hand.
+		If this card is Special Summoned: You can target 1 Spell/Trap you control; until the end of the next turn, while you control a WATER monster, that target cannot be destroyed by card effects (even if this card leaves the field). Once per turn: You can target an equal number of face-up monsters you control and cards your opponent controls; change those monsters you control to face-down Defense Position, also return those opponent's cards to the hand.
 	Link Marker Left: yes
 	Link Marker Right: yes
 	attack: 1100
