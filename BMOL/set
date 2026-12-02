@@ -1776,11 +1776,12 @@ card:
 		=> Quick Effect pop that is paid by your hand and accumulated GY resources
 		==> fairly generic, but does take a discard, so that's ok?
 		==> nah, still feels gross, so let's also tie it to LP shenanigans (having Whenua up or using the Prosperity GY effect can still trigger it as a quickie!)
+		==> further refinement: recycling is always available, but pop is only if you gained LP during the same turn by the point it resolves - which will always be the case if you discard an EARTH monster and have Whenua up!
 		
 		Maybe an EARTH lock somewhere to limit usability in Po-Koro?
 		=> Could make the EARTH Warrior Tuner magick contingent on having higher LP, though at that point one of the other effects probably has to die to make room
 	time created: 2025-08-17 17:54:20
-	time modified: 2026-11-22 17:13:28
+	time modified: 2026-12-02 15:46:22
 	card type: synchro monster
 	name: Onu-Matoran Ussalry
 	attribute: earth
@@ -1793,8 +1794,8 @@ card:
 	type 5: <word-list-ENeffect></word-list-ENeffect>
 	monster type: <prefix>[</prefix><word-list-ENrace>Warrior</word-list-ENrace><sep> / </sep><word-list-ENeffect>Synchro</word-list-ENeffect><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
 	rule text:
-		1 Tuner + 1+ non-Tuner EARTH monsters
-		For this card's Synchro Summon, you can treat 1 EARTH Warrior monster you control as a Tuner. Your opponent's monsters lose ATK/DEF equal to the difference between your LP and your opponent's. If your EARTH monster attacks a Defense Position monster, and you paid LP this turn, inflict piercing battle damage to your opponent. Once per turn, if you gain LP: You can discard 1 card; place 1 EARTH monster from your GY or banishment on the bottom of the Deck, then you can destroy 1 card your opponent controls.
+		1 Tuner + 1+ non-Tuners
+		For this card's Synchro Summon, you can treat 1 EARTH Warrior monster you control as a Tuner. Your opponent's monsters lose ATK/DEF equal to the difference between your LP and your opponent's. During any turn you paid LP, this card can attack all monsters your opponent controls, once each. Once per turn (Quick Effect): You can discard 1 card; place 1 EARTH monster from your GY or banishment on the bottom of the Deck, then, if you gained LP this turn, you can destroy 1 card your opponent controls.
 	attack: 2100
 	defense: 1500
 	gamecode: 10100418
