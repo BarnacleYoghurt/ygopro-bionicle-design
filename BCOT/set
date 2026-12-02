@@ -1271,8 +1271,14 @@ card:
 		==> Allows you to stall for just a single turn in emergencies even against an established board
 		
 		v3.20.3: Remove turn limit on negation for Special Summoned monsters' effects, since otherwise the card does practically nothing going second and folds to anything that Special Summons during your turn
+		
+		v5.3.2 revision: A couple of tweaks for smoother operation.
+		=> get rid of the weird Standby Phase rollover on the protection clause, we can just have that be tied exactly to the turn and still have a mostly functional "cheat window" during the End Phase
+		=> negation no longer limited to Special Summoned monsters, so we don't get BTFO by Normal Summons - in the modern game, the correct loophole for playing against this is instead to prepare your effects for the Ko-Koro player's turn and get firing as soon as they try to do something with monsters
+		=> negate condition counts resolution rather than activation - very experimental feature, but theoretically crucial because it lets you use Nuju to out boards if you can somehow make him without activating another monster first
+		==> if this doesn't work, I guess we just have to hope that everything else stops a board that could counter Nuju from appearing to begin with?
 	time created: 2014-12-09 17:11:13
-	time modified: 2022-06-25 16:17:18
+	time modified: 2026-12-02 17:03:35
 	card type: spell card
 	name: Ko-Koro, Village of Ice
 	attribute: spell
@@ -1281,8 +1287,8 @@ card:
 	rule text:
 		While all face-up monsters you control are WATER (min. 1), apply these effects.
 		<sym-auto>*</sym-auto>If you did not declare an attack during your last turn, monsters your opponent controls cannot attack the turn they are Summoned.
-		<sym-auto>*</sym-auto>If none of your opponent's cards were destroyed or banished by your card effects since your last Standby Phase, monsters you control cannot be destroyed by your opponent's card effects, also your opponent cannot target them with card effects.
-		<sym-auto>*</sym-auto>If you did not activate any monster effects this turn, negate the effects of face-up Special Summoned monsters while your opponent controls them.
+		<sym-auto>*</sym-auto>If none of your opponent's cards were destroyed or banished by your card effect this turn, monsters you control cannot be destroyed by your opponent's card effects, also your opponent cannot target them with card effects.
+		<sym-auto>*</sym-auto>If you have not resolved any monster effects this turn, negate the effects of face-up monsters while your opponent controls them.
 	rarity: common
 	gamecode: 10100029
 card:
