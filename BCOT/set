@@ -309,7 +309,7 @@ card:
 		==> Maybe "except this card's" is better?
 		=> For comfort: Make recycling effect mandatory, so you don't misclick it away - want  to activate it pretty much always anyway, and in the cases where not the other effect makes it easy to get the card in question to GY/banished again 
 	time created: 2014-12-08 21:30:21
-	time modified: 2022-06-04 17:08:26
+	time modified: 2026-12-02 17:13:49
 	card type: link monster
 	name: Turaga Nokama
 	attribute: water
@@ -323,7 +323,7 @@ card:
 	monster type: <prefix>[</prefix><word-list-ENrace>Spellcaster</word-list-ENrace><sep> / </sep><word-list-ENeffect>Link</word-list-ENeffect><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
 	rule text:
 		2 monsters, including a WATER Warrior monster
-		Cannot be destroyed by battle while it points to a monster. (Quick Effect): You can banish 1 card from your GY, then discard 1 card; until the end of this turn, this card and monsters it points to are unaffected by the effects of cards with a different card type (Monster, Spell, and/or Trap) than the card banished to activate this effect, except this card's. During your opponent's End Phase, if this card points to a monster (Quick Effect): You can target 1 of your WATER monsters that is banished or in your GY; add it to your hand. You can only use each effect of "Turaga Nokama" once per turn.
+		Cannot be destroyed by battle while it points to a monster. (Quick Effect): You can banish 1 card from your GY, then discard 1 card; until the end of this turn, this card and monsters it points to are unaffected by the effects of cards with a different card type (Monster, Spell, and/or Trap) than the card banished to activate this effect, except this card's. During your opponent's End Phase, if this card points to a monster (Quick Effect): You can target 1 WATER monster in your GY or banishment; add it to your hand. You can only use each effect of "Turaga Nokama" once per turn.
 	Link Marker Up: yes
 	Link Marker UR: none
 	Link Marker DL: yes
@@ -1022,7 +1022,7 @@ card:
 card:
 	has styling: false
 	notes:
-		{{Pay 1000 LP to add EARTH Warrior to hand}}
+		{{Pay 800 LP to add EARTH Warrior to hand}}
 		
 		LP gain = overseeing the work (work here being the process of using up your monsters)
 		=> Potentially better to put this on Onu-Koro and the active LP gain effect from Onu-Koro on Whenua 
@@ -1039,7 +1039,7 @@ card:
 		==> Total GY count remains identical, so it does not hinder Onu-Koro and may avoid being useful to Po-Koro (though any deck with GY effects can make use of dumping a specific monster, so probably not)
 		==> Really good with Goukis since it lets you activate Rematch even if only 1 material was a Gouki, but does it actually synergize with the not yet existent Onu-Matoran?
 	time created: 2014-12-08 21:30:21
-	time modified: 2022-06-04 17:31:31
+	time modified: 2026-12-02 17:15:31
 	card type: link monster
 	name: Turaga Whenua
 	attribute: earth
@@ -1053,7 +1053,7 @@ card:
 	monster type: <prefix>[</prefix><word-list-ENrace>Spellcaster</word-list-ENrace><sep> / </sep><word-list-ENeffect>Link</word-list-ENeffect><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
 	rule text:
 		2 monsters, including an EARTH Warrior monster
-		Each time an EARTH monster(s) is sent from your hand or field to the GY, gain 400 LP for each. If this card is Link Summoned: You can pay 1000 LP; add 1 Level 4 or lower EARTH Warrior monster from your Deck to your hand, with a different name from the cards in your GY. You can only use this effect of "Turaga Whenua" once per turn.
+		Each time an EARTH monster(s) is sent from your hand or field to the GY, gain 400 LP for each. If this card is Link Summoned: You can pay 800 LP; add 1 Level 4 or lower EARTH Warrior monster from your Deck to your hand, with a different name from the cards in your GY. You can only use this effect of "Turaga Whenua" once per turn.
 	Link Marker UR: none
 	Link Marker Down: yes
 	Link Marker DL: none
