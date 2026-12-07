@@ -2056,7 +2056,7 @@ card:
 		==> my cope for not setting up the topdeck after this change: Vakama has visions, so he knows the future exactly; Jaa just knows possibilities from his studies, but not the exact order of the deck
 		==> also the whole process can now be seen as "take a prophecy (S/T), study it, put it back once done, and use the knowledge to guide another Matoran (under cryptic prophecy-related conditions)"
 	time created: 2020-03-02 07:53:28
-	time modified: 2026-12-02 18:27:51
+	time modified: 2026-12-07 22:27:27
 	card type: effect monster
 	name: Matoran Scribe Jaa
 	attribute: water
@@ -2068,7 +2068,7 @@ card:
 	type 4: <word-list-ENeffect></word-list-ENeffect>
 	type 5: <word-list-ENeffect></word-list-ENeffect>
 	monster type: <prefix>[</prefix><word-list-ENrace>Warrior</word-list-ENrace><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
-	rule text: You can Special Summon this card (from your hand) by banishing 1 Spell/Trap from your hand or field. If this card is sent to the GY: You can target 1 of your banished Spells/Traps; shuffle it into the Deck, and if you do, Special Summon 1 WATER "Matoran" monster from your GY, except "Matoran Scribe Jaa", but negate its effects, also you cannot Special Summon while you control that face-up monster, except with Spell/Trap effects. You can only use each effect of "Matoran Scribe Jaa" once per turn.
+	rule text: You can Special Summon this card (from your hand) by banishing 1 Spell/Trap from your hand or field. You can only Special Summon "Matoran Scribe Jaa" once per turn this way. If this card is sent to the GY: You can target 1 of your banished Spells/Traps; shuffle it into the Deck, and if you do, Special Summon 1 WATER "Matoran" monster from your GY, except "Matoran Scribe Jaa", but negate its effects, also you cannot Special Summon while you control that face-up monster, except with Spell/Trap effects. You can only use each effect of "Matoran Scribe Jaa" once per turn.
 	attack: 300
 	defense: 700
 	gamecode: 10100065
