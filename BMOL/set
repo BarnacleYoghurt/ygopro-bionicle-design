@@ -945,12 +945,12 @@ card:
 		==> would open up some lovely synergies if the Matoran search worked with any Field Spell, but the Attribute tags are only on the custom ones unfortunately
 		==> if you run Fall of Ta-Koro, any non-DARK monster on the field is sufficient!
 	time created: 2019-07-29 10:47:06
-	time modified: 2026-12-02 15:34:39
+	time modified: 2026-12-03 14:19:51
 	card type: spell card
 	name: Kolhii Field
 	attribute: spell
 	level: <sym-auto>%</sym-auto>
-	image: image69
+	image: image68
 	rule text: When this card is activated: You can place from your Deck or GY in your Field Zone, 1 "-Koro" Field Spell that mentions the Attribute of a monster on the field or in your GY. During the Main Phase: You can add from your Deck to your hand, 1 "Matoran" monster whose Attribute is mentioned on a "-Koro" card in your Field Zone, but you cannot Special Summon for the rest of this turn, except Warrior monsters and/or monsters with that Attribute. You can only use this effect of "Kolhii Field" once per turn.
 	gamecode: 10100409
 card:
@@ -1263,7 +1263,7 @@ card:
 		==> Trigger on SS: Add 2 - most efficient, may be too much without a lock (compare Krosea, BW Berformet), but technically a Link-2 is inherently a minus ...
 		===> Kolhii Field does plus (and lock) itself, so let's see how it adds up in practice
 	time created: 2022-12-01 20:16:06
-	time modified: 2026-11-04 17:54:29
+	time modified: 2026-12-03 14:47:07
 	card type: link monster
 	name: Matoran Kolhii Champions
 	attribute: water
@@ -1371,12 +1371,12 @@ card:
 		=> boosts ATK (hammer end) and gives protection (scoop end)
 		=> straight shot to wipe out column (Takua's move), sets up direct attack for Champions (via replay)
 	time created: 2016-02-25 12:30:33
-	time modified: 2026-11-04 18:02:57
+	time modified: 2026-12-06 22:45:16
 	card type: spell card
 	name: Kolhii Stick
 	attribute: spell
 	level: <sym-auto>+</sym-auto>
-	image: image53
+	image: image69
 	rule text: Equip only to a Warrior monster. The equipped monster gains 600 ATK, also the first time each turn it would be destroyed by battle or card effect, it is not destroyed. If the equipped monster declares an attack: You can destroy all other cards in its column. You can only use this effect of "Kolhii Stick" once per turn.
 	gamecode: 10100449
 card:
@@ -1781,12 +1781,12 @@ card:
 		Maybe an EARTH lock somewhere to limit usability in Po-Koro?
 		=> Could make the EARTH Warrior Tuner magick contingent on having higher LP, though at that point one of the other effects probably has to die to make room
 	time created: 2025-08-17 17:54:20
-	time modified: 2026-12-02 15:46:22
+	time modified: 2026-12-07 16:48:10
 	card type: synchro monster
 	name: Onu-Matoran Ussalry
 	attribute: earth
 	level: <sym-auto>*</sym-auto><sym-auto>*</sym-auto><sym-auto>*</sym-auto><sym-auto>*</sym-auto><sym-auto>*</sym-auto>
-	image: image65
+	image: image53
 	type 1: <word-list-ENrace>Warrior</word-list-ENrace>
 	type 2: <word-list-ENeffect>Synchro</word-list-ENeffect>
 	type 3: <word-list-ENeffect>Effect</word-list-ENeffect>
@@ -1799,6 +1799,141 @@ card:
 	attack: 2100
 	defense: 1500
 	gamecode: 10100418
+card:
+	has styling: false
+	notes:
+		Native target to link Matau into
+		
+		Direct attack because flying
+		
+		On-Summon removal effect to chain block triggers in the GY (and even isolate them from Called by)
+		
+		Tags out into a "pilot" or "bird" (not a Gukko-Kahu though, that one's too big?)
+	time created: 2025-08-17 18:39:54
+	time modified: 2026-12-07 16:51:03
+	card type: link monster
+	name: Le-Matoran Gukko Force
+	attribute: wind
+	level: 
+	image: 
+	type 1: <word-list-ENrace>Warrior</word-list-ENrace>
+	type 2: <word-list-ENeffect>Link</word-list-ENeffect>
+	type 3: <word-list-ENeffect>Effect</word-list-ENeffect>
+	type 4: <word-list-ENeffect></word-list-ENeffect>
+	type 5: <word-list-ENeffect></word-list-ENeffect>
+	monster type: <prefix>[</prefix><word-list-ENrace>Warrior</word-list-ENrace><sep> / </sep><word-list-ENeffect>Link</word-list-ENeffect><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
+	rule text:
+		2+ WIND monsters
+		Can attack directly if all monsters you control are WIND. You can only use 1 of the following effects of "Le-Matoran Gukko Force" per turn, and only once that turn. If this card is Link Summoned: You can banish up to 3 WIND monsters from your GY, then target that many cards on the field; return them to the hand. During the Main Phase (Quick Effect): You can return this card to the Extra Deck; Special Summon 1 WIND monster with 1800 or less ATK from your GY or banishment.
+	Link Marker Up: yes
+	Link Marker DL: yes
+	Link Marker DR: yes
+	attack: 1900
+	defense: 1600
+	link number: 3
+	gamecode: DRAFT10100427
+card:
+	has styling: false
+	notes: [[Alias:10100409]]
+	time created: 2019-07-29 10:47:06
+	time modified: 2026-12-03 14:14:27
+	card type: spell card
+	name: Kolhii Field
+	attribute: spell
+	level: <sym-auto>%</sym-auto>
+	image: image5
+	rule text: When this card is activated: You can place from your Deck or GY in your Field Zone, 1 "-Koro" Field Spell that mentions the Attribute of a monster on the field or in your GY. During the Main Phase: You can add from your Deck to your hand, 1 "Matoran" monster whose Attribute is mentioned on a "-Koro" card in your Field Zone, but you cannot Special Summon for the rest of this turn, except Warrior monsters and/or monsters with that Attribute. You can only use this effect of "Kolhii Field" once per turn.
+	gamecode: 11100409
+card:
+	has styling: false
+	notes: [[Alias:10100415]]
+	time created: 2022-12-01 20:16:06
+	time modified: 2026-12-03 14:41:41
+	card type: link monster
+	name: Matoran Kolhii Champions
+	attribute: water
+	level: <sym-auto>*</sym-auto><sym-auto>*</sym-auto><sym-auto>*</sym-auto><sym-auto>*</sym-auto>
+	image: image67
+	type 1: <word-list-ENrace>Warrior</word-list-ENrace>
+	type 2: <word-list-ENeffect>Link</word-list-ENeffect>
+	type 3: <word-list-ENeffect>Effect</word-list-ENeffect>
+	type 4: <word-list-ENeffect></word-list-ENeffect>
+	type 5: <word-list-ENeffect></word-list-ENeffect>
+	monster type: <prefix>[</prefix><word-list-ENrace>Warrior</word-list-ENrace><sep> / </sep><word-list-ENeffect>Link</word-list-ENeffect><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
+	rule text:
+		2 monsters with the same Attribute, including a Warrior monster
+		This card's Attribute becomes the shared Attribute(s) of the materials used for its Link Summon. Can attack directly if your opponent controls no monsters in its column. During the Main Phase: You can add 1 "Kolhii Field" and/or 1 "Kolhii Stick" from your Deck to your hand, then send 1 card from your hand or field to the GY. You can only use this effect of "Matoran Kolhii Champions" once per turn.
+	Link Marker Up: yes
+	Link Marker UR: none
+	Link Marker Down: yes
+	Link Marker DL: none
+	Link Marker DR: none
+	attack: 1200
+	defense: 1200
+	link number: 2
+	gamecode: 11100415
+card:
+	has styling: false
+	notes:
+		[[Alias:10100415]]
+		
+		(Onu-Koro)
+	time created: 2022-12-01 20:16:06
+	time modified: 2026-12-06 19:39:21
+	card type: link monster
+	name: Matoran Kolhii Champions
+	attribute: water
+	level: <sym-auto>*</sym-auto><sym-auto>*</sym-auto><sym-auto>*</sym-auto><sym-auto>*</sym-auto>
+	image: image71
+	type 1: <word-list-ENrace>Warrior</word-list-ENrace>
+	type 2: <word-list-ENeffect>Link</word-list-ENeffect>
+	type 3: <word-list-ENeffect>Effect</word-list-ENeffect>
+	type 4: <word-list-ENeffect></word-list-ENeffect>
+	type 5: <word-list-ENeffect></word-list-ENeffect>
+	monster type: <prefix>[</prefix><word-list-ENrace>Warrior</word-list-ENrace><sep> / </sep><word-list-ENeffect>Link</word-list-ENeffect><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
+	rule text:
+		2 monsters with the same Attribute, including a Warrior monster
+		This card's Attribute becomes the shared Attribute(s) of the materials used for its Link Summon. Can attack directly if your opponent controls no monsters in its column. During the Main Phase: You can add 1 "Kolhii Field" and/or 1 "Kolhii Stick" from your Deck to your hand, then send 1 card from your hand or field to the GY. You can only use this effect of "Matoran Kolhii Champions" once per turn.
+	Link Marker Up: yes
+	Link Marker UR: none
+	Link Marker Down: yes
+	Link Marker DL: none
+	Link Marker DR: none
+	attack: 1200
+	defense: 1200
+	link number: 2
+	gamecode: 12100415
+card:
+	has styling: false
+	notes:
+		[[Alias:10100415]]
+		
+		(Ko-Koro)
+	time created: 2022-12-01 20:16:06
+	time modified: 2026-12-06 18:55:50
+	card type: link monster
+	name: Matoran Kolhii Champions
+	attribute: water
+	level: <sym-auto>*</sym-auto><sym-auto>*</sym-auto><sym-auto>*</sym-auto><sym-auto>*</sym-auto>
+	image: image70
+	type 1: <word-list-ENrace>Warrior</word-list-ENrace>
+	type 2: <word-list-ENeffect>Link</word-list-ENeffect>
+	type 3: <word-list-ENeffect>Effect</word-list-ENeffect>
+	type 4: <word-list-ENeffect></word-list-ENeffect>
+	type 5: <word-list-ENeffect></word-list-ENeffect>
+	monster type: <prefix>[</prefix><word-list-ENrace>Warrior</word-list-ENrace><sep> / </sep><word-list-ENeffect>Link</word-list-ENeffect><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep>]<soft></soft></sep><word-list-ENeffect></word-list-ENeffect>
+	rule text:
+		2 monsters with the same Attribute, including a Warrior monster
+		This card's Attribute becomes the shared Attribute(s) of the materials used for its Link Summon. Can attack directly if your opponent controls no monsters in its column. During the Main Phase: You can add 1 "Kolhii Field" and/or 1 "Kolhii Stick" from your Deck to your hand, then send 1 card from your hand or field to the GY. You can only use this effect of "Matoran Kolhii Champions" once per turn.
+	Link Marker Up: yes
+	Link Marker UR: none
+	Link Marker Down: yes
+	Link Marker DL: none
+	Link Marker DR: none
+	attack: 1200
+	defense: 1200
+	link number: 2
+	gamecode: 13100415
 version control:
 	type: none
 apprentice code: 
