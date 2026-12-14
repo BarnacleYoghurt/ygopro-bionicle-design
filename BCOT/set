@@ -658,7 +658,7 @@ card:
 card:
 	has styling: false
 	notes:
-		{{Special Summon this card and change a monster to Defense Position}}
+		{{Special Summon this card}}
 		{{Make another face-up card unaffected by card effects}}
 		
 		
@@ -681,8 +681,15 @@ card:
 		=> instead of lowering ATK, change to defense position - fits the "getting comfy" interpretation better and more effectively neutralizes Huki
 		
 		3.16.1: Move handtrap effect to field to suit Warrior design policies better, in exchange allow SS effect to also trigger from hand
+		
+		v5.3.3 tweak: drop the position change on summon again
+		=> leads to weird activatability mechanics because mandatory
+		=> intrudes upon the niche of Lightfish in Ga-Koro decks
+		=> situational utility on top of recurability feels unwarranted
+		=> (shame about the Huki interaction though)
+		==> maybe we can make it fully work again in the Po-Koro update
 	time created: 2014-12-10 20:58:53
-	time modified: 2022-06-06 20:16:21
+	time modified: 2026-12-13 20:12:16
 	card type: effect monster
 	name: C.C. Matoran Maku
 	attribute: water
@@ -692,7 +699,7 @@ card:
 	type 2: <word-list-ENeffect>Effect</word-list-ENeffect>
 	type 3: <word-list-ENeffect></word-list-ENeffect>
 	monster type: <prefix>[</prefix><word-list-ENrace>Warrior</word-list-ENrace><sep> / </sep><word-list-ENeffect>Effect</word-list-ENeffect><sep-soft></sep-soft><word-list-ENeffect></word-list-ENeffect><sep-soft></sep-soft><sep>]<soft></soft></sep>
-	rule text: When your opponent activates a card or effect on the field (Quick Effect): You can Special Summon this card from your hand or GY to your zone in that card's column, and if you do, change 1 face-up monster on the field to Defense Position. (Quick Effect): You can target 1 other face-up card you control; for the rest of this Chain, or until the end of this turn if it is a "Matoran" monster, it is unaffected by card effects, except its own. You can only use each effect of "C.C. Matoran Maku" once per turn.
+	rule text: When your opponent activates a card or effect on the field (Quick Effect): You can Special Summon this card from your hand or GY to your zone in that card's column. (Quick Effect): You can target 1 other face-up card you control; for the rest of this Chain, or until the end of this turn if it is a "Matoran" monster, it is unaffected by card effects, except its own. You can only use each effect of "C.C. Matoran Maku" once per turn.
 	attack: 500
 	defense: 200
 	rarity: common
