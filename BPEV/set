@@ -1248,8 +1248,10 @@ card:
 card:
 	has styling: false
 	notes:
-		{{Activate by banishing Bahrag}}
+		{{Activate the turn it was Set}}
 		{{Special Summon 1 "Bohrok" Xyz Monster}}
+		{{Activate by sending a card to the GY}}
+		{{Activate by banishing 2 "Bahrag" monsters}}
 		{{Returns to Extra Deck during opponent's End Phase}}
 		
 		Launch the Kal while simultaneously setting up the banished Bahrag situation so they actually have a mission to fulfill
@@ -1269,6 +1271,7 @@ card:
 		===> maybe make that face-up card?
 		===> last minute observation: having both a condition and a cost on the turbo looks kind of paranoid, especially now that the summons are temporary ....
 		====> clever change would be only having the condition on activation and letting the Bahrag be banished as an alternate cost for the effect, but too late to change that now - maybe in a legacy update
+		=====> v5.3.3 tweak: yeah, that
 		==> actually having to run the Bahrag specifically kind of screws fusion builds with the extra tight ED space ...
 		===> Solution: "by banishing 2 Level 8 or higher Bohrok monsters with different names from your Extra Deck" (lore is still satisfied by certain Krana-Kal only interacting with banished Bahrag)
 		===> on the other hand, the turbo might not actually be THAT important ...
@@ -1279,13 +1282,13 @@ card:
 		
 		Not so sure about this name
 	time created: 2023-02-07 09:23:59
-	time modified: 2025-03-10 11:44:45
+	time modified: 2026-12-14 23:10:03
 	card type: trap card
 	name: Bohrok Kalifornication
 	attribute: trap
 	level: <sym-auto>%</sym-auto>
 	image: image15
-	rule text: If your opponent controls a face-up card, you can activate this card the turn it was Set, by banishing 2 "Bahrag" monsters with different names from your Extra Deck. During the Main Phase: You can send 1 "Bohrok" or "Krana" card from your hand or face-up field to the GY, then target up to 2 "Bohrok" monsters in your GY; Special Summon 1 "Bohrok" Xyz Monster from your Extra Deck, and if you do, attach the targeted monsters to it as material, but return it to the Extra Deck during your opponent's End Phase. You can only use this effect of "Bohrok Kalifornication" once per turn.
+	rule text: If your opponent controls a face-up card, you can activate this card the turn it was Set. During the Main Phase: You can either send 1 "Bohrok" or "Krana" card from your hand or face-up field to the GY, or banish 2 "Bahrag" monsters with different names from your Extra Deck, then target up to 2 "Bohrok" monsters in your GY; Special Summon 1 "Bohrok" Xyz Monster from your Extra Deck, and if you do, attach the targeted monsters to it as material, but return it to the Extra Deck during your opponent's End Phase. You can only use this effect of "Bohrok Kalifornication" once per turn.
 	gamecode: 10100345
 card:
 	has styling: false
