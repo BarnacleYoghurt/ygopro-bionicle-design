@@ -1263,7 +1263,7 @@ card:
 		==> Trigger on SS: Add 2 - most efficient, may be too much without a lock (compare Krosea, BW Berformet), but technically a Link-2 is inherently a minus ...
 		===> Kolhii Field does plus (and lock) itself, so let's see how it adds up in practice
 	time created: 2022-12-01 20:16:06
-	time modified: 2026-12-03 14:47:07
+	time modified: 2026-12-14 23:16:49
 	card type: link monster
 	name: Matoran Kolhii Champions
 	attribute: water
@@ -1283,7 +1283,7 @@ card:
 	Link Marker Down: yes
 	Link Marker DL: none
 	Link Marker DR: none
-	attack: 1200
+	attack: 1400
 	defense: 1200
 	link number: 2
 	gamecode: 10100415
