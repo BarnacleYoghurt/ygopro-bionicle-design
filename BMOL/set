@@ -1849,7 +1849,7 @@ card:
 	has styling: false
 	notes: [[Alias:10100415]]
 	time created: 2022-12-01 20:16:06
-	time modified: 2026-12-03 14:41:41
+	time modified: 2026-12-14 23:32:03
 	card type: link monster
 	name: Matoran Kolhii Champions
 	attribute: water
@@ -1869,7 +1869,7 @@ card:
 	Link Marker Down: yes
 	Link Marker DL: none
 	Link Marker DR: none
-	attack: 1200
+	attack: 1400
 	defense: 1200
 	link number: 2
 	gamecode: 11100415
@@ -1880,7 +1880,7 @@ card:
 		
 		(Onu-Koro)
 	time created: 2022-12-01 20:16:06
-	time modified: 2026-12-06 19:39:21
+	time modified: 2026-12-14 23:32:07
 	card type: link monster
 	name: Matoran Kolhii Champions
 	attribute: water
@@ -1900,7 +1900,7 @@ card:
 	Link Marker Down: yes
 	Link Marker DL: none
 	Link Marker DR: none
-	attack: 1200
+	attack: 1400
 	defense: 1200
 	link number: 2
 	gamecode: 12100415
@@ -1911,7 +1911,7 @@ card:
 		
 		(Ko-Koro)
 	time created: 2022-12-01 20:16:06
-	time modified: 2026-12-06 18:55:50
+	time modified: 2026-12-14 23:32:09
 	card type: link monster
 	name: Matoran Kolhii Champions
 	attribute: water
@@ -1931,7 +1931,7 @@ card:
 	Link Marker Down: yes
 	Link Marker DL: none
 	Link Marker DR: none
-	attack: 1200
+	attack: 1400
 	defense: 1200
 	link number: 2
 	gamecode: 13100415
