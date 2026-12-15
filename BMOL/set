@@ -5,7 +5,7 @@ set info:
 	title: Bionicle - Mask of Light
 	code: BMOL
 	language: EN
-	edition: Version 5.3.2
+	edition: Version 5.3.3
 	copyright: © 2014 THE LEGO GROUP
 card:
 	has styling: false
@@ -1372,12 +1372,12 @@ card:
 		=> boosts ATK (hammer end) and gives protection (scoop end)
 		=> straight shot to wipe out column (Takua's move), sets up direct attack for Champions (via replay)
 	time created: 2016-02-25 12:30:33
-	time modified: 2026-12-06 22:45:16
+	time modified: 2026-12-15 10:13:32
 	card type: spell card
 	name: Kolhii Stick
 	attribute: spell
 	level: <sym-auto>+</sym-auto>
-	image: image69
+	image: image65
 	rule text: Equip only to a Warrior monster. The equipped monster gains 600 ATK, also the first time each turn it would be destroyed by battle or card effect, it is not destroyed. If the equipped monster declares an attack: You can destroy all other cards in its column. You can only use this effect of "Kolhii Stick" once per turn.
 	gamecode: 10100449
 card:
@@ -1783,12 +1783,12 @@ card:
 		Maybe an EARTH lock somewhere to limit usability in Po-Koro?
 		=> Could make the EARTH Warrior Tuner magick contingent on having higher LP, though at that point one of the other effects probably has to die to make room
 	time created: 2025-08-17 17:54:20
-	time modified: 2026-12-14 23:15:28
+	time modified: 2026-12-15 15:52:40
 	card type: synchro monster
 	name: Onu-Matoran Ussalry
 	attribute: earth
 	level: <sym-auto>*</sym-auto><sym-auto>*</sym-auto><sym-auto>*</sym-auto><sym-auto>*</sym-auto><sym-auto>*</sym-auto>
-	image: image53
+	image: image69
 	type 1: <word-list-ENrace>Warrior</word-list-ENrace>
 	type 2: <word-list-ENeffect>Synchro</word-list-ENeffect>
 	type 3: <word-list-ENeffect>Effect</word-list-ENeffect>
