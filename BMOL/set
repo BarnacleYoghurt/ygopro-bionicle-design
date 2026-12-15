@@ -1586,6 +1586,7 @@ card:
 		So secluded he's a Trap Card
 		=> fast-tracked activation condition as an easy way to get a second Nuju material without activating any monster effects
 		==> of course this is also a 1-card combo Ga-Koro can use, but it's nigh-impossible to lock that off without also inconveniencing Hahli's travels...
+		===> v5.3.3 attempt: require no monsters at all while carving a more specific niche for the Toudo/Nuju cases - should at least conflict with turn 0 stuff in Ga-Koro
 		=> adds continuous Spell/Trap negation to your lockdown board
 		==> if we can afford it, this should really require another WATER monster so it isn't just a semi-generic floodgate...
 		==> alternatively: make it negate only once, Nuju can reset it anyway
@@ -1593,14 +1594,14 @@ card:
 		I'd love to have some kind of extra normal summon on here, but it's awkward to fit on a trap monster
 		=> is on toudo now
 	time created: 2025-08-17 18:44:16
-	time modified: 2026-11-22 17:04:44
+	time modified: 2026-12-15 09:59:27
 	card type: trap card
 	name: Matoran Hermit Kantai
 	attribute: trap
 	level: <sym-auto>%</sym-auto>
 	image: image35
 	rule text:
-		If you did not activate any non-WATER monster effects this turn, you can activate this card the turn it was Set. Special Summon this card as an Effect Monster (Warrior/WATER/Level 4/ATK 1000/DEF 2000) with the following effect (this card is also still a Trap).
+		If you control no monsters, or if this card was Set by the effect of a WATER monster, you can activate this card the turn it was Set. Special Summon this card as an Effect Monster (Warrior/WATER/Level 4/ATK 1000/DEF 2000) with the following effect (this card is also still a Trap).
 		<sym-auto>*</sym-auto>Negate the effect of your opponent's first Spell/Trap Card or effect that resolves while this card is face-up in the Monster Zone and all face-up monsters you control are WATER.
 		You can only activate 1 "Matoran Hermit Kantai" per turn.
 	gamecode: 10100424
